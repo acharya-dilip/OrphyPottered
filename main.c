@@ -4,6 +4,12 @@
 static void activate (GtkApplication *app,gpointer user_data) {
     GtkWidget *windowMain;
 
+    //Implementation of windowMain
+    windowMain = gtk_application_window_new(app);
+    gtk_window_set_title(GTK_WINDOW(windowMain),"OrphyPotterd");
+    gtk_window_set_default_size(GTK_WINDOW(windowMain),400,400);
+    gtk_window_present(GTK_WINDOW(windowMain));
+
 
 }
 
